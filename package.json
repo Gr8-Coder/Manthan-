@@ -1,0 +1,10 @@
+{
+  "name": "magnum-platform",
+  "private": true,
+  "scripts": {
+    "dev:web": "npm --prefix web run dev",
+    "dev:api": "uvicorn app.main:app --app-dir api --reload",
+    "lint:web": "npm --prefix web run lint"
+  }
+}
+
